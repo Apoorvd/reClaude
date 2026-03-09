@@ -1,12 +1,16 @@
 {
-  "name": "reclaude",
-  "module": "index.ts",
+  "name": "@codecrafters/claude-code",
+  "description": "Build your own Claude Code challenge, from CodeCrafters",
   "type": "module",
-  "private": true,
+  "scripts": {
+    "dev": "bun run app/main.ts"
+  },
+  "dependencies": {
+    "openai": "^6.16.0",
+    "zod": "^4.3.6",
+    "zx": "^8.8.5"
+  },
   "devDependencies": {
     "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
   }
 }
